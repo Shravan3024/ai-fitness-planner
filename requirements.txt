@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+pymongo
+python-dotenv
+bcrypt
